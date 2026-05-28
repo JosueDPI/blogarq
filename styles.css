@@ -25,6 +25,7 @@
     background: var(--cream);
     color: var(--text);
     line-height: 1.7;
+    overflow-x: hidden;
   }
 
   body::selection {
@@ -929,13 +930,187 @@
     transform: translateY(0);
   }
 
+  @media (max-width: 1024px) {
+    .hero { padding: 4.5rem 3rem 3.5rem; }
+    .index-section { padding: 2.25rem 3rem; }
+    .hero-meta {
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      max-width: 720px;
+    }
+    .toc-grid { gap: 0.5rem; }
+    main { padding: 3.5rem 1.75rem; }
+  }
+
+  @media (max-width: 920px) {
+    html { scroll-padding-top: 78px; }
+    .nav-logo {
+      max-width: calc(100vw - 96px);
+      font-size: 0.9rem;
+      line-height: 1.15;
+      white-space: normal;
+    }
+    .nav-links {
+      max-height: calc(100vh - 60px);
+      overflow-y: auto;
+    }
+  }
+
   @media (max-width: 768px) {
-    .hero { padding: 3rem 1.5rem 2.5rem; }
-    .index-section { padding: 2rem 1.5rem; }
+    .hero {
+      min-height: auto;
+      padding: 3.5rem 1.5rem 2.75rem;
+    }
+    .hero::before {
+      left: 52%;
+      top: -120px;
+      width: 320px;
+      height: 320px;
+    }
+    .hero::after {
+      left: 68%;
+      width: 170px;
+      height: 170px;
+    }
+    .hero p { font-size: 0.95rem; }
+    .hero-meta {
+      flex-direction: column;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 1.5rem;
+    }
+    .hero-meta .hero-tag {
+      max-width: 100%;
+      margin-bottom: 0;
+      text-align: left;
+    }
+    .index-section { padding: 2rem 1.2rem; }
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+    .toc-item {
+      width: 100%;
+      min-width: 0;
+      align-items: flex-start;
+      line-height: 1.35;
+    }
+    .toc-num { flex: 0 0 auto; }
+    main { padding: 2.5rem 1.1rem; }
+    article {
+      margin-bottom: 3.5rem;
+      scroll-margin-top: 92px;
+    }
+    .section-header {
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+    }
+    .section-number { font-size: 2.4rem; }
+    .section-title-wrap h2 { font-size: 1.45rem; }
+    .card,
+    .conclusion {
+      padding: 1.4rem 1.2rem;
+    }
+    .concept-map { padding: 1.7rem 1.2rem; }
+    .map-branches,
+    .qubit-grid {
+      grid-template-columns: 1fr;
+    }
     .response-grid { grid-template-columns: 1fr; }
-    main { padding: 2.5rem 1.2rem; }
-    .theme-visual img { height: 240px; }
-    article { scroll-margin-top: 110px; }
+    .activity-header {
+      align-items: flex-start;
+      padding: 1rem 1.2rem;
+    }
+    .activity-body { padding: 1.3rem 1.2rem; }
+    .table-wrap {
+      margin-left: -0.2rem;
+      margin-right: -0.2rem;
+      padding-bottom: 0.35rem;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      min-width: 640px;
+      font-size: 0.84rem;
+    }
+    thead th,
+    td {
+      padding: 0.75rem 0.85rem;
+    }
+    .theme-visual img {
+      height: clamp(210px, 52vw, 300px);
+    }
+  }
+
+  @media (max-width: 520px) {
+    nav {
+      padding: 0 0.9rem;
+      height: 58px;
+    }
+    .nav-links { top: 58px; }
+    .nav-logo {
+      max-width: calc(100vw - 82px);
+      font-size: 0.78rem;
+      letter-spacing: 0.03em;
+    }
+    .nav-toggle-label {
+      width: 38px;
+      height: 38px;
+    }
+    .hero {
+      padding: 3rem 1rem 2.25rem;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      max-width: 100%;
+    }
+    .hero-tag {
+      font-size: 0.66rem;
+      letter-spacing: 0.1em;
+    }
+    .index-section h2 {
+      line-height: 1.35;
+      letter-spacing: 0.08em;
+    }
+    main { padding: 2rem 0.9rem; }
+    .section-header {
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .section-number { font-size: 2rem; }
+    .card,
+    .conclusion,
+    .qubit-card,
+    .response-box,
+    .map-branch {
+      padding: 1.15rem;
+    }
+    .map-center-box {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      font-size: 0.9rem;
+    }
+    .timeline {
+      padding-left: 1.6rem;
+    }
+    .timeline::before { left: 6px; }
+    .timeline-item::before {
+      left: -1.55rem;
+    }
+    .activity-header {
+      gap: 0.75rem;
+    }
+    .activity-icon {
+      width: 32px;
+      height: 32px;
+    }
+    .read-more-btn {
+      width: 100%;
+      justify-content: center;
+      white-space: normal;
+      text-align: center;
+    }
+    footer { padding: 1.5rem 1rem; }
   }
 
   @media (prefers-reduced-motion: reduce) {
