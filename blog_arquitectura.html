@@ -1,0 +1,1086 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Blog de Arquitectura de Computadoras</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#header" class="nav-logo" data-text="Arq. de Computadoras">Arq. de Computadoras</a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menú">
+  <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+  <ul class="nav-links">
+    <li><a href="#tema1">El Computador</a></li>
+    <li><a href="#tema2">Evolución</a></li>
+    <li><a href="#tema3">Clasificación</a></li>
+    <li><a href="#tema4">Arquitectura</a></li>
+    <li><a href="#tema5">Tipos de arquitectura</a></li>
+    <li><a href="#tema6">Sistema de numeración</a></li>
+    <li><a href="#tema7">Componentes internos</a></li>
+    <li><a href="#conclusiones">Conclusiones</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header id="header" class="hero">
+  <div class="hero-tag">Primer Parcial · Trabajo Autónomo</div>
+  <h1>Mi Blog de Arquitectura de Computadoras</h1>
+  <p>Un recorrido académico por los fundamentos, evolución y futuro de las computadoras: desde su arquitectura básica hasta la computación cuántica.</p>
+  <div class="hero-meta">
+    <span class="hero-tag"><strong>Autor:</strong> Jossue Moya</span>
+    <span class="hero-tag"><strong>Universidad:</strong> Universidad Laica Eloy Alfaro de Manabí</span>
+    <span class="hero-tag"><strong>Materia:</strong> Arquitectura de Computadoras</span>
+  </div>
+</header>
+
+<!-- INDEX -->
+<section class="index-section">
+  <h2>📋 Índice de Contenidos</h2>
+  <div class="toc-grid">
+    <a href="#tema1" class="toc-item"><span class="toc-num">01</span> El Computador — Concepto y partes</a>
+    <a href="#componentes-principales" class="toc-item toc-sub"><span class="toc-num">01.1</span> Componentes principales</a>
+    <a href="#evolucion" class="toc-item toc-sub"><span class="toc-num">01.2</span> Evolución de la arquitectura</a>
+    <a href="#cuadro" class="toc-item toc-sub"><span class="toc-num">01.3</span> Generaciones de computadoras</a>
+    <a href="#mapa" class="toc-item toc-sub"><span class="toc-num">01.4</span> Mapa conceptual</a>
+    <a href="#actividad1" class="toc-item toc-sub"><span class="toc-num">01.5</span> Actividad de evolución</a>
+    <a href="#actividad-ta" class="toc-item toc-sub"><span class="toc-num">01.6</span> Computadoras cuánticas</a>
+    <a href="#que-es-cuantica" class="toc-item toc-sub"><span class="toc-num">01.7</span> Qué es una computadora cuántica</a>
+    <a href="#avances-cuanticos" class="toc-item toc-sub"><span class="toc-num">01.8</span> Avances recientes</a>
+    <a href="#usos-cuanticos" class="toc-item toc-sub"><span class="toc-num">01.9</span> Para qué sirven</a>
+    <a href="#tema2" class="toc-item"><span class="toc-num">02</span> Evolución de las computadoras</a>
+    <a href="#vida-diaria" class="toc-item toc-sub"><span class="toc-num">02.1</span> Computadora en la vida diaria</a>
+    <a href="#elementos-computadora" class="toc-item toc-sub"><span class="toc-num">02.2</span> Dónde encontramos computadoras</a>
+    <a href="#importancia-computadora" class="toc-item toc-sub"><span class="toc-num">02.3</span> Importancia actual</a>
+    <a href="#beneficios-informatica" class="toc-item toc-sub"><span class="toc-num">02.4</span> Beneficios de la informática</a>
+    <a href="#fallo-computadoras" class="toc-item toc-sub"><span class="toc-num">02.5</span> Si dejaran de funcionar</a>
+    <a href="#opinion-ia" class="toc-item toc-sub"><span class="toc-num">02.6</span> Opinión de la IA</a>
+    <a href="#programas-ia" class="toc-item toc-sub"><span class="toc-num">02.7</span> Programas de IA</a>
+    <a href="#tema3" class="toc-item"><span class="toc-num">03</span> Clasificación de las computadoras</a>
+    <a href="#investigar-clasificacion" class="toc-item toc-sub"><span class="toc-num">03.1</span> Investigar</a>
+    <a href="#tipos-tecnologia" class="toc-item toc-sub"><span class="toc-num">03.2</span> Tipos según tecnología</a>
+    <a href="#dato-hardware" class="toc-item toc-sub"><span class="toc-num">03.3</span> Dato curioso de hardware</a>
+    <a href="#tipos-tamano" class="toc-item toc-sub"><span class="toc-num">03.4</span> Tipos según tamaño</a>
+    <a href="#tema4" class="toc-item"><span class="toc-num">04</span> Arquitectura y estructura</a>
+    <a href="#estructura-basica" class="toc-item toc-sub"><span class="toc-num">04.1</span> Estructura básica</a>
+    <a href="#actividad-arquitectura" class="toc-item toc-sub"><span class="toc-num">04.2</span> Actividad</a>
+    <a href="#tema5" class="toc-item"><span class="toc-num">05</span> Tipos de arquitectura del computador</a>
+    <a href="#tema6" class="toc-item"><span class="toc-num">06</span> Sistema de numeración</a>
+    <a href="#tema7" class="toc-item"><span class="toc-num">07</span> Componentes internos del computador</a>
+    <a href="#conclusiones" class="toc-item"><span class="toc-num">08</span> Conclusiones</a>
+    <a href="#conclusion-computador" class="toc-item toc-sub"><span class="toc-num">08.1</span> El computador y su arquitectura</a>
+    <a href="#conclusion-evolucion" class="toc-item toc-sub"><span class="toc-num">08.2</span> Evolución histórica</a>
+    <a href="#conclusion-cuantica" class="toc-item toc-sub"><span class="toc-num">08.3</span> Computadoras cuánticas</a>
+  </div>
+</section>
+
+<!-- MAIN -->
+<main>
+
+  <!-- TEMA 1: EL COMPUTADOR -->
+  <article id="tema1">
+    <div class="section-header">
+      <div class="section-number">01</div>
+      <div class="section-title-wrap">
+        <div class="section-tag">Tema Principal</div>
+        <h2>El Computador</h2>
+      </div>
+    </div>
+
+    <!-- Resumen -->
+    <div class="card">
+      <p>Un <strong>computador</strong> (o computadora) es una máquina electrónica capaz de recibir, procesar, almacenar y producir información de forma automática, siguiendo instrucciones programadas. La arquitectura de una computadora describe la organización interna de sus componentes y cómo estos interactúan entre sí.</p>
+      <p>Toda computadora, sin importar su tamaño o potencia, se basa en el mismo principio fundamental: <strong>entrada → procesamiento → almacenamiento → salida</strong>. Este modelo fue formalizado por John von Neumann en 1945 y sigue siendo la base de prácticamente todos los sistemas modernos.</p>
+    </div>
+
+    <div class="theme-visual">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Computadora moderna con componentes tecnológicos" loading="lazy">
+    </div>
+
+    <div class="highlight">
+      <p><strong>Dato clave:</strong> El modelo de Von Neumann establece que tanto los datos como los programas se almacenan en la misma memoria, lo que permite a la computadora ser reprogramada sin modificar su hardware.</p>
+    </div>
+
+    <!-- Partes principales -->
+    <div class="card">
+      <h3 id="componentes-principales">Componentes principales de un computador</h3>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Componente</th>
+              <th>Función</th>
+              <th>Ejemplos</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>CPU (Procesador)</td>
+              <td>Ejecuta instrucciones y realiza cálculos. Es el "cerebro" del sistema.</td>
+              <td>Intel Core i9, AMD Ryzen 9</td>
+            </tr>
+            <tr>
+              <td>Memoria RAM</td>
+              <td>Almacenamiento temporal de datos e instrucciones en uso.</td>
+              <td>DDR4, DDR5</td>
+            </tr>
+            <tr>
+              <td>Almacenamiento</td>
+              <td>Guarda datos de forma permanente o semipermanente.</td>
+              <td>SSD NVMe, HDD, USB</td>
+            </tr>
+            <tr>
+              <td>Placa base</td>
+              <td>Conecta e interconecta todos los componentes entre sí.</td>
+              <td>ASUS ROG, MSI MPG</td>
+            </tr>
+            <tr>
+              <td>GPU (Tarjeta gráfica)</td>
+              <td>Procesa gráficos e imágenes; también usado en IA y cálculo paralelo.</td>
+              <td>NVIDIA RTX 4090, AMD RX 7900</td>
+            </tr>
+            <tr>
+              <td>Dispositivos E/S</td>
+              <td>Permiten la interacción entre el usuario y la máquina.</td>
+              <td>Teclado, monitor, ratón, impresora</td>
+            </tr>
+            <tr>
+              <td>Fuente de poder</td>
+              <td>Transforma la corriente eléctrica para alimentar los componentes.</td>
+              <td>PSU 650W, 800W</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Evolución -->
+    <div id="evolucion">
+      <div class="section-header">
+        <div class="section-number">02</div>
+        <div class="section-title-wrap">
+          <div class="section-tag">Historia</div>
+          <h2>Evolución de la Arquitectura</h2>
+        </div>
+      </div>
+
+      <div class="card">
+        <p>La historia de la computadora es una de las transformaciones tecnológicas más aceleradas que ha vivido la humanidad. En menos de 80 años, pasamos de máquinas del tamaño de habitaciones enteras a chips invisibles al ojo humano.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">1940s — 1ra Generación</div>
+          <h4>Tubos de vacío</h4>
+          <p>Computadoras enormes (ocupaban cuartos enteros), muy lentas, consumían enormes cantidades de energía y se sobrecalentaban con frecuencia. Ejemplo: ENIAC (1945), que pesaba 27 toneladas.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1950s — 2da Generación</div>
+          <h4>Transistores</h4>
+          <p>Reemplazaron los tubos de vacío. Mucho más pequeños, eficientes y confiables. Permitieron reducir el tamaño de las computadoras y aumentar su velocidad de procesamiento.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1960s — 3ra Generación</div>
+          <h4>Circuitos integrados</h4>
+          <p>Miles de transistores en un solo chip. Reducción masiva de tamaño y costo. Nació el concepto de computadora para uso empresarial e institucional.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1970s–80s — 4ta Generación</div>
+          <h4>Microprocesadores</h4>
+          <p>Toda la CPU en un solo chip (Intel 4004, 1971). Nacen las computadoras personales (PC). Apple, IBM y Microsoft emergen como protagonistas del mercado.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1990s–hoy — 5ta Generación</div>
+          <h4>Inteligencia Artificial y dispositivos portátiles</h4>
+          <p>Laptops, smartphones, tablets, dispositivos wearables. Procesadores multinúcleo, SSDs, GPU para IA. La computación se vuelve ubicua y personal.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cuadro comparativo generaciones -->
+    <div id="cuadro">
+      <div class="section-header">
+        <div class="section-number">03</div>
+        <div class="section-title-wrap">
+          <div class="section-tag">Cuadro Comparativo</div>
+          <h2>Generaciones de Computadoras</h2>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Generación</th>
+              <th>Período</th>
+              <th>Tecnología base</th>
+              <th>Tamaño</th>
+              <th>Velocidad</th>
+              <th>Almacenamiento</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1ª Generación</td>
+              <td>1940–1956</td>
+              <td>Tubos de vacío</td>
+              <td>Habitación entera</td>
+              <td>Muy lenta (ms)</td>
+              <td>Tarjetas perforadas</td>
+            </tr>
+            <tr>
+              <td>2ª Generación</td>
+              <td>1956–1963</td>
+              <td>Transistores</td>
+              <td>Armario grande</td>
+              <td>Lenta (microseg.)</td>
+              <td>Cintas magnéticas</td>
+            </tr>
+            <tr>
+              <td>3ª Generación</td>
+              <td>1964–1971</td>
+              <td>Circuitos integrados</td>
+              <td>Escritorio grande</td>
+              <td>Media (nanoseg.)</td>
+              <td>Discos magnéticos</td>
+            </tr>
+            <tr>
+              <td>4ª Generación</td>
+              <td>1971–1989</td>
+              <td>Microprocesadores</td>
+              <td>Escritorio personal</td>
+              <td>Rápida (MHz–GHz)</td>
+              <td>Discos duros (HDD)</td>
+            </tr>
+            <tr>
+              <td>5ª Generación</td>
+              <td>1990–hoy</td>
+              <td>IA, nanotecnología</td>
+              <td>Bolsillo / portátil</td>
+              <td>Muy rápida (GHz+)</td>
+              <td>SSD, nube, NVMe</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Mapa conceptual -->
+    <div id="mapa">
+      <div class="section-header">
+        <div class="section-number">04</div>
+        <div class="section-title-wrap">
+          <div class="section-tag">Organización Visual</div>
+          <h2>Mapa Conceptual — El Computador</h2>
+        </div>
+      </div>
+
+      <div class="concept-map">
+        <h3>🗺 Mapa Conceptual</h3>
+        <div class="map-center">
+          <div class="map-center-box">EL COMPUTADOR</div>
+        </div>
+        <div class="map-branches">
+          <div class="map-branch">
+            <h4>⚙️ Procesamiento</h4>
+            <ul>
+              <li>CPU (Unidad Central)</li>
+              <li>ALU (operaciones aritméticas)</li>
+              <li>Unidad de Control</li>
+              <li>Registros internos</li>
+            </ul>
+          </div>
+          <div class="map-branch">
+            <h4>💾 Almacenamiento</h4>
+            <ul>
+              <li>Memoria RAM (temporal)</li>
+              <li>ROM (permanente)</li>
+              <li>Caché (ultra rápida)</li>
+              <li>SSD / HDD (masivo)</li>
+            </ul>
+          </div>
+          <div class="map-branch">
+            <h4>⌨️ Entrada</h4>
+            <ul>
+              <li>Teclado</li>
+              <li>Ratón</li>
+              <li>Escáner</li>
+              <li>Micrófono / Cámara</li>
+            </ul>
+          </div>
+          <div class="map-branch">
+            <h4>📤 Salida</h4>
+            <ul>
+              <li>Monitor / Pantalla</li>
+              <li>Impresora</li>
+              <li>Parlantes</li>
+              <li>Proyector</li>
+            </ul>
+          </div>
+          <div class="map-branch">
+            <h4>📡 Comunicación</h4>
+            <ul>
+              <li>Placa de red (NIC)</li>
+              <li>Wi-Fi / Bluetooth</li>
+              <li>Puertos USB, HDMI</li>
+              <li>Bus de datos</li>
+            </ul>
+          </div>
+          <div class="map-branch">
+            <h4>⚡ Energía</h4>
+            <ul>
+              <li>Fuente de poder (PSU)</li>
+              <li>Batería (portátiles)</li>
+              <li>UPS (protección)</li>
+              <li>Regulación de voltaje</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- ACTIVIDAD 1 -->
+    <div id="actividad1">
+      <div class="section-header">
+        <div class="section-number">05</div>
+        <div class="section-title-wrap">
+          <div class="section-tag">Actividad · Actuación</div>
+          <h2>Cómo ha evolucionado la arquitectura</h2>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-header">
+          <div class="activity-icon">💬</div>
+          <div>
+            <h3>Actividad de reflexión grupal</h3>
+            <span>Discusión en grupos de 3 — 5 minutos</span>
+          </div>
+        </div>
+        <div class="activity-body">
+          <p><strong>Consigna:</strong> Discutan cómo creen que ha cambiado la arquitectura de las computadoras desde sus inicios hasta hoy. Piensen en tamaño, velocidad y capacidad.</p>
+
+          <ul class="activity-points">
+            <li><strong>Tamaño:</strong> De computadoras grandes como habitaciones a dispositivos portátiles.</li>
+            <li><strong>Velocidad:</strong> Aumento exponencial en la velocidad de procesamiento (de milisegundos a nanosegundos).</li>
+            <li><strong>Almacenamiento:</strong> De tarjetas perforadas y cintas magnéticas a SSDs NVMe de varios terabytes.</li>
+            <li><strong>Integración:</strong> Nuevos componentes como tarjetas gráficas dedicadas y unidades SSD que antes no existían.</li>
+            <li><strong>Conectividad:</strong> Las computadoras modernas se comunican en tiempo real con millones de dispositivos.</li>
+          </ul>
+
+          <p><strong>Reflexión del grupo:</strong></p>
+          <div class="response-grid">
+            <div class="response-box">
+              <h5>¿Qué cambió más?</h5>
+              <p>El tamaño fue la transformación más visible: de máquinas que llenaban habitaciones enteras a computadoras que caben en la palma de la mano. Pero internamente, la velocidad de procesamiento fue el avance más impactante para el usuario cotidiano.</p>
+            </div>
+            <div class="response-box">
+              <h5>¿Qué permanece igual?</h5>
+              <p>El principio fundamental de Von Neumann sigue vigente: entrada, procesamiento, almacenamiento y salida. La arquitectura lógica básica no ha cambiado radicalmente, aunque su implementación física es radicalmente diferente.</p>
+            </div>
+            <div class="response-box">
+              <h5>Sobre el tamaño</h5>
+              <p>La miniaturización fue impulsada por la Ley de Moore: cada dos años, el número de transistores en un chip se duplica. Esto permitió empacar más potencia en espacios cada vez más reducidos.</p>
+            </div>
+            <div class="response-box">
+              <h5>Sobre la capacidad</h5>
+              <p>Un smartphone moderno tiene más poder de procesamiento que las computadoras que guiaron las misiones Apolo a la Luna en 1969, eso resume perfectamente cuánto ha avanzado la arquitectura.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- ACTIVIDAD TA: COMPUTADORAS CUANTICAS -->
+    <div id="actividad-ta">
+      <div class="section-header">
+        <div class="section-number">06</div>
+        <div class="section-title-wrap">
+          <div class="section-tag">Actividad TA · Investigación</div>
+          <h2>Computadoras Cuánticas</h2>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-header">
+          <div class="activity-icon">⚛️</div>
+          <div>
+            <h3>Actividad TA — Investigación</h3>
+            <span>Basada en artículos, libros e información segura</span>
+          </div>
+        </div>
+        <div class="activity-body">
+          <p><strong>Consigna:</strong> Investiga todo lo concerniente a computadoras cuánticas. Revisa artículos, libros e información segura.</p>
+        </div>
+      </div>
+
+      <!-- ¿Qué es? -->
+      <div class="card">
+        <h3 id="que-es-cuantica">¿Qué es una computadora cuántica?</h3>
+        <p>Una computadora cuántica es un dispositivo tecnológico avanzado que utiliza los principios de la <strong>mecánica cuántica</strong> para realizar operaciones de cálculo. A diferencia de las computadoras clásicas, que procesan información en forma de <em>bits</em> (valores de 0 o 1), las computadoras cuánticas utilizan <strong>qubits</strong> (bits cuánticos), que pueden representar 0, 1, o ambos estados al mismo tiempo gracias al fenómeno llamado <em>superposición</em>.</p>
+        <p>Esta propiedad les permite explorar múltiples soluciones simultáneamente, resolviendo ciertos tipos de problemas complejos en tiempos exponencialmente más cortos que cualquier supercomputadora clásica.</p>
+      </div>
+
+      <!-- Principios fundamentales -->
+      <div class="qubit-grid">
+        <div class="qubit-card">
+          <h4>⚛️ Superposición Cuántica</h4>
+          <p>Un qubit puede ser 0 y 1 al mismo tiempo, hasta que es medido. Esto permite procesar múltiples estados en paralelo, aumentando radicalmente el poder computacional.</p>
+        </div>
+        <div class="qubit-card">
+          <h4>🧠 Entrelazamiento Cuántico</h4>
+          <p>Dos qubits pueden vincularse de modo que el estado de uno afecta instantáneamente al otro, sin importar la distancia. Optimiza la comunicación y sincronización entre qubits.</p>
+        </div>
+        <div class="qubit-card">
+          <h4>🌐 Interferencia Cuántica</h4>
+          <p>Los algoritmos cuánticos amplifican caminos que llevan a la respuesta correcta y cancelan los erróneos, similar a cómo las olas de agua se refuerzan o se anulan entre sí.</p>
+        </div>
+        <div class="qubit-card">
+          <h4>❄️ Condiciones extremas</h4>
+          <p>Los qubits son sensibles a cualquier perturbación. Por eso deben operar cerca del cero absoluto (−273°C), más frío que el espacio exterior, para preservar la coherencia cuántica.</p>
+        </div>
+      </div>
+
+      <!-- Diferencias -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Característica</th>
+              <th>Computadora Clásica</th>
+              <th>Computadora Cuántica</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Unidad de información</td>
+              <td>Bit (0 o 1)</td>
+              <td>Qubit (0, 1 o ambos simultáneamente)</td>
+            </tr>
+            <tr>
+              <td>Procesamiento</td>
+              <td>Secuencial / paralelo limitado</td>
+              <td>Paralelismo masivo cuántico</td>
+            </tr>
+            <tr>
+              <td>Temperatura de operación</td>
+              <td>Temperatura ambiente</td>
+              <td>Cercana al cero absoluto (≈ −273°C)</td>
+            </tr>
+            <tr>
+              <td>Tipo de resultado</td>
+              <td>Determinista (siempre el mismo resultado)</td>
+              <td>Probabilístico (requiere múltiples ejecuciones)</td>
+            </tr>
+            <tr>
+              <td>Tamaño actual</td>
+              <td>Desde micro chips hasta servidores</td>
+              <td>Grandes instalaciones especializadas</td>
+            </tr>
+            <tr>
+              <td>Aplicación ideal</td>
+              <td>Tareas cotidianas, software, multimedia</td>
+              <td>Criptografía, simulación molecular, IA avanzada</td>
+            </tr>
+            <tr>
+              <td>Costo</td>
+              <td>Desde muy accesible hasta miles de dólares</td>
+              <td>Millones de dólares (los más básicos desde $8.700)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Avances actuales -->
+      <div class="card">
+        <h3 id="avances-cuanticos">Avances recientes (2024–2025)</h3>
+        <p>La carrera por la supremacía cuántica ha producido hitos notables en los últimos años:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Empresa / Institución</th><th>Hito</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Google</td>
+                <td>Presentó el chip <strong>Willow</strong> (2024): realizó en menos de 5 minutos un cálculo que a un superordenador le tomaría 10.000 trillones de años.</td>
+              </tr>
+              <tr>
+                <td>IBM</td>
+                <td>Desarrolló el procesador <strong>Condor</strong> con 1.121 qubits, superando por primera vez la barrera de los 1.000 qubits. Ahora prioriza calidad y reducción de errores.</td>
+              </tr>
+              <tr>
+                <td>Univ. de Ciencia y Tecnología de China</td>
+                <td>Presentó un microchip con <strong>105 qubits</strong>, con ventaja computacional un millón de veces superior a la de Google en su tipo.</td>
+              </tr>
+              <tr>
+                <td>MIT</td>
+                <td>Publicó el <em>Quantum Index Report 2025</em>, analizando el estado de la ingeniería cuántica y los retos para construir sistemas escalables.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Aplicaciones -->
+      <div class="card">
+        <h3 id="usos-cuanticos">¿Para qué sirven?</h3>
+        <p>Las computadoras cuánticas no reemplazarán a las clásicas para tareas cotidianas, sino que resolverán problemas hasta ahora imposibles:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Campo</th><th>Aplicación</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Criptografía</td><td>Romper y crear sistemas de cifrado avanzados; distribución cuántica de claves (QKD).</td></tr>
+              <tr><td>Farmacéutica</td><td>Simulación molecular para diseñar nuevos medicamentos con mayor precisión.</td></tr>
+              <tr><td>Logística</td><td>Optimización de rutas y cadenas de suministro a escala global.</td></tr>
+              <tr><td>Inteligencia Artificial</td><td>Entrenamiento de modelos mucho más complejos y precisos en menor tiempo.</td></tr>
+              <tr><td>Finanzas</td><td>Análisis de riesgos y modelos financieros de alta complejidad.</td></tr>
+              <tr><td>Cambio climático</td><td>Simulación de sistemas climáticos complejos para predicciones más precisas.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Desafíos -->
+      <div class="highlight">
+        <p><strong>Desafíos actuales:</strong> Los qubits son extremadamente sensibles a perturbaciones del entorno (temperatura, campos magnéticos, vibraciones), lo que provoca errores en los cálculos. Lograr la <em>corrección de errores cuánticos</em> y la <em>escalabilidad</em> (aumentar el número de qubits sin perder precisión) son los dos grandes retos que la ciencia enfrenta hoy.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- TEMA 2: EVOLUCIÓN DE LAS COMPUTADORAS -->
+  <article id="tema2">
+    <div class="section-header">
+      <div class="section-number">02</div>
+      <div class="section-title-wrap">
+        <div class="section-tag">Tema 2</div>
+        <h2>Evolución de las computadoras</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <p>La evolución de las computadoras muestra cómo la tecnología pasó de máquinas enormes y limitadas a dispositivos pequeños, rápidos y conectados. Cada etapa introdujo nuevas formas de procesar información, reducir el tamaño y aumentar la capacidad.</p>
+      <p>Desde los primeros equipos de tubos de vacío hasta los procesadores actuales con múltiples núcleos, el cambio más importante fue la <strong>miniaturización</strong> y la <strong>integración de componentes</strong>.</p>
+    </div>
+
+    <div class="theme-visual">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Evolución tecnológica de computadoras desde la primera generación hasta hoy" loading="lazy">
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">1940–1956</div>
+        <h4>Primera generación</h4>
+        <p>Tubos de vacío, tamaño de habitaciones, alto consumo energético y programación manual con tarjetas perforadas.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1956–1963</div>
+        <h4>Segunda generación</h4>
+        <p>Transistores, menor tamaño, mayor confiabilidad y aparición de lenguajes de programación más sencillos.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1964–1971</div>
+        <h4>Tercera generación</h4>
+        <p>Circuitos integrados, computadoras más rápidas y usadas en empresas e instituciones.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1971–1989</div>
+        <h4>Cuarta generación</h4>
+        <p>Microprocesadores, aparición de las PCs, sistemas operativos y software comercial.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1990–hoy</div>
+        <h4>Quinta generación</h4>
+        <p>Laptops, smartphones, inteligencia artificial, almacenamiento SSD, conectividad global y computación en la nube.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 id="vida-diaria">1. La computadora en la vida diaria</h3>
+      <p>La computadora se ha convertido en una herramienta transversal dentro de la cotidianidad. Su presencia no se limita a un escritorio o a una oficina, sino que atraviesa el hogar, la educación, el transporte, la salud y el comercio. En la actualidad, muchas actividades que antes requerían intervención manual o procesos físicos ahora se realizan mediante sistemas digitales.</p>
+      <p>Este cambio no solo simplifica tareas, sino que también redefine la manera en que las personas interactúan con la información. La computadora permite acceder a contenido, gestionar datos, comunicarse en tiempo real y automatizar procesos que antes demandaban más tiempo y esfuerzo.</p>
+    </div>
+
+    <div class="card">
+      <h3 id="elementos-computadora">2. Cinco elementos donde encontramos una computadora</h3>
+      <ul>
+        <li><strong>Hogar:</strong> para estudiar, ver contenido, administrar cuentas y trabajar desde casa.</li>
+        <li><strong>Celular o tablet:</strong> como dispositivo personal que integra comunicación, navegación, compras y entretenimiento.</li>
+        <li><strong>Transporte:</strong> en sistemas de GPS, control de tráfico, aplicaciones de movilidad y monitoreo de rutas.</li>
+        <li><strong>Escuela o universidad:</strong> en plataformas educativas, tareas, presentaciones y laboratorios tecnológicos.</li>
+        <li><strong>Trabajo:</strong> para documentar procesos, gestionar información, diseñar, programar y atender clientes.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 id="importancia-computadora">3. Importancia de tener una computadora en la actualidad</h3>
+      <p>Tener una computadora en la actualidad es importante porque facilita el acceso a la información, la formación académica y las oportunidades laborales. Además, permite participar de manera activa en una sociedad cada vez más conectada y digitalizada.</p>
+      <p>Desde el punto de vista personal, una computadora amplía el acceso al conocimiento y mejora la productividad. Desde el punto de vista social, contribuye a la inclusión digital y a la reducción de brechas tecnológicas entre las personas y las instituciones.</p>
+    </div>
+
+    <div class="card">
+      <h3 id="beneficios-informatica">4. Beneficios de la informática en la actualidad</h3>
+      <p>La informática aporta beneficios concretos a la productividad, la comunicación y la toma de decisiones. Permite automatizar procesos repetitivos, procesar grandes cantidades de datos y compartir información de forma rápida y segura.</p>
+      <p>También contribuye a la innovación en sectores como la salud, la educación, la manufactura y las finanzas. En este contexto, la informática se convierte en una herramienta estratégica para mejorar la eficiencia y ampliar las posibilidades tecnológicas de una sociedad.</p>
+    </div>
+
+    <div class="card">
+      <h3 id="fallo-computadoras">5. Qué sucedería si dejaran de funcionar las computadoras</h3>
+      <p>Si las computadoras dejaran de funcionar, el impacto sería inmediato en prácticamente todos los ámbitos de la vida moderna. Se vería afectada la educación virtual, la banca digital, el comercio electrónico, la comunicación empresarial y los servicios de salud.</p>
+      <p>Además, numerosas industrias dependen de sistemas informáticos para operar con seguridad y continuidad. En consecuencia, una interrupción generalizada de las computadoras generaría pérdidas económicas, retrasos en procesos críticos y una disminución importante de la productividad.</p>
+    </div>
+
+    <div class="card">
+      <h3 id="opinion-ia">6. Qué opino de la IA</h3>
+      <p>La inteligencia artificial representa una de las tecnologías más relevantes de la actualidad. Considero que su valor depende de cómo se implemente: si se utiliza de forma responsable, puede mejorar la productividad, facilitar tareas complejas y aportar soluciones en diversos sectores.</p>
+      <p>Mi opinión es que la IA debe verse como una herramienta de apoyo al ser humano, no como una sustitución total de su capacidad de pensar, decidir y crear. Su uso ético, transparente y supervisado es fundamental para que beneficie a la sociedad.</p>
+    </div>
+
+    <div class="card">
+      <h3 id="programas-ia">7. Conozco algún programa de IA</h3>
+      <p>Actualmente existen varios programas de inteligencia artificial que forman parte del uso cotidiano y profesional. Algunos ejemplos comunes son:</p>
+      <ul>
+        <li><strong>ChatGPT:</strong> para generar textos, responder preguntas y apoyar la redacción.</li>
+        <li><strong>Microsoft Copilot:</strong> para asistir en tareas de oficina, programación y análisis de información.</li>
+        <li><strong>Google Gemini:</strong> para búsquedas avanzadas, síntesis de contenido y respuestas multimodales.</li>
+        <li><strong>Canva AI:</strong> para la creación de diseños y contenido visual con apoyo automatizado.</li>
+      </ul>
+      <p>Estos programas muestran cómo la IA ya está presente en la educación, el trabajo y la creatividad, y que su adopción seguirá creciendo en los próximos años.</p>
+    </div>
+
+    <div class="highlight">
+      <p><strong>Conclusión del tema 2:</strong> La computadora ha pasado de ser una herramienta exclusiva a convertirse en un componente esencial de la vida moderna. Su evolución, junto con el avance de la inteligencia artificial, ha transformado la manera en que las personas aprenden, trabajan, se comunican y toman decisiones.</p>
+    </div>
+  </article>
+
+  <!-- TEMA 3: CLASIFICACIÓN DE LAS COMPUTADORAS -->
+  <article id="tema3">
+    <div class="section-header">
+      <div class="section-number">03</div>
+      <div class="section-title-wrap">
+        <div class="section-tag">Tema 3</div>
+        <h2>Clasificación de las computadoras</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <p>Las computadoras se pueden clasificar según su tamaño, uso, potencia y propósito. Esta clasificación ayuda a entender por qué existen equipos tan distintos como un reloj inteligente, una laptop o un supercomputador.</p>
+    </div>
+
+    <div class="theme-visual">
+      <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80" alt="Diversos tipos de computadoras y dispositivos tecnológicos" loading="lazy">
+    </div>
+
+    <div class="card">
+      <h3 id="investigar-clasificacion">Investigar</h3>
+      <p>Responde los siguientes puntos como parte de la actividad del Tema 3 y usa fuentes confiables para tu búsqueda.</p>
+      <ol>
+        <li>Los tipos de computadoras según el tipo de tecnología: analógica, digital e híbrida.</li>
+        <li>Un dato novedoso y curioso de la actualidad relacionado con el hardware.</li>
+        <li>Dos tipos de computadoras según su tamaño.</li>
+        <li>Una tabla con las 5 computadoras más potentes y la información solicitada.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3 id="tipos-tecnologia">Tipos según tecnología</h3>
+      <p>Las computadoras también se diferencian por la forma en que procesan la información:</p>
+      <ul class="activity-points">
+        <li><strong>Analógica:</strong> Utiliza señales continuas para representar datos. Estas máquinas miden variables físicas como temperatura, presión o voltaje, y su salida cambia de forma gradual. Ejemplos: osciloscopios analógicos, algunos equipos médicos antiguos y sistemas de control industrial.</li>
+        <li><strong>Digital:</strong> Maneja información en forma de bits (0 y 1). Es el tipo más común hoy, presente en ordenadores personales, laptops, servidores y dispositivos móviles. Su ventaja es la precisión y la capacidad de almacenar grandes cantidades de datos.</li>
+        <li><strong>Híbrida:</strong> Combina componentes analógicos y digitales. Aprovecha la precisión digital junto con la capacidad de procesamiento de señales analógicas. Ejemplos: algunos instrumentos de laboratorio, sistemas de telecomunicaciones y controladores de máquinas industriales.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 id="dato-hardware">Dato curioso de hardware</h3>
+      <p>En la actualidad, uno de los datos más sorprendentes es que <strong>las tarjetas gráficas de alta gama</strong> para inteligencia artificial ya superan en potencia de cálculo a muchas supercomputadoras de hace solo una década. Además, los centros de datos utilizan sistemas de refrigeración líquida para mantener los chips a temperaturas seguras y mejorar la eficiencia energética.</p>
+    </div>
+
+    <div class="card">
+      <h3 id="tipos-tamano">Tipos según tamaño</h3>
+      <p>El tamaño de una computadora influencia su uso y su capacidad tecnológica. Dos de los tipos más destacados son:</p>
+      <ul class="activity-points">
+        <li><strong>Computadoras grandes:</strong> Incluyen supercomputadoras y mainframes. Ocupan salas completas o centros de datos y se usan en investigación científica, meteorología, simulaciones y cálculos de alto rendimiento.</li>
+        <li><strong>Computadoras pequeñas:</strong> Son dispositivos portátiles o embebidos, como laptops, tablets, smartphones y microcontroladores. Se emplean en la vida diaria, en productos electrónicos personales y en sistemas integrados.</li>
+      </ul>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tipo de computador</th>
+            <th>Año, país</th>
+            <th>Características</th>
+            <th>Dónde las encontramos</th>
+            <th>Capacidad de procesamiento</th>
+            <th>Precio</th>
+            <th>Imagen</th>
+            <th>Usuarios</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HPE Frontier</td>
+            <td>2022, Estados Unidos</td>
+            <td>Supercomputadora exaescala, 8.7 millones de núcleos, procesadores AMD EPYC.</td>
+            <td>Laboratorio Nacional Oak Ridge.</td>
+            <td>1.1 exaFLOPS.</td>
+            <td>≈ US$600 millones.</td>
+            <td><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80" alt="Racks de supercomputadora en un centro de datos" loading="lazy"></td>
+            <td>Científicos e investigadores de alto rendimiento.</td>
+          </tr>
+          <tr>
+            <td>Fugaku</td>
+            <td>2020, Japón</td>
+            <td>CPU Fujitsu A64FX, diseñado para eficiencia energética y simulaciones científicas.</td>
+            <td>Centro RIKEN, Kobe.</td>
+            <td>442 petaflops.</td>
+            <td>≈ US$1.2 mil millones.</td>
+            <td><img src="https://images.unsplash.com/photo-1519112234918-2a6c7ee6935c?auto=format&fit=crop&w=400&q=80" alt="Interior de un centro de datos con servidores" loading="lazy"></td>
+            <td>Investigadores en climatología, biomedicina y simulación.</td>
+          </tr>
+          <tr>
+            <td>Summit</td>
+            <td>2018, Estados Unidos</td>
+            <td>IBM POWER9 + NVIDIA GPUs; muy usado en inteligencia artificial y física.</td>
+            <td>Laboratorio Nacional Oak Ridge.</td>
+            <td>200 petaflops.</td>
+            <td>≈ US$200 millones.</td>
+            <td><img src="https://images.unsplash.com/photo-1518183214770-9cffbec72538?auto=format&fit=crop&w=400&q=80" alt="Centro de datos con filas de servidores iluminados" loading="lazy"></td>
+            <td>Equipos de I+D, científicos de datos y desarrolladores de IA.</td>
+          </tr>
+          <tr>
+            <td>Sunway TaihuLight</td>
+            <td>2016, China</td>
+            <td>Procesadores SW26010, más de 10 millones de núcleos, alto rendimiento en simulaciones.</td>
+            <td>Centro Nacional de Supercomputación, Wuxi.</td>
+            <td>93 petaflops.</td>
+            <td>≈ US$273 millones.</td>
+            <td><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80" alt="Racks de servidores en un centro de datos grande" loading="lazy"></td>
+            <td>Especialistas en modelado climático y simulación científica.</td>
+          </tr>
+          <tr>
+            <td>LUMI</td>
+            <td>2021, Finlandia</td>
+            <td>Cluster HPE con AMD, uno de los superordenadores más rápidos de Europa.</td>
+            <td>Centro CSC, Kajaani.</td>
+            <td>552 petaflops.</td>
+            <td>≈ US$600 millones.</td>
+            <td><img src="https://images.unsplash.com/photo-1496309732348-3627f1c9e9a8?auto=format&fit=crop&w=400&q=80" alt="Sala de servidores de alta capacidad" loading="lazy"></td>
+            <td>Investigadores europeos y equipos científicos multinacionales.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <!-- TEMA 4: ARQUITECTURA Y ESTRUCTURA -->
+  <article id="tema4">
+    <div class="section-header">
+      <div class="section-number">04</div>
+      <div class="section-title-wrap">
+        <div class="section-tag">Tema 4</div>
+        <h2>Arquitectura y estructura</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <p>La <strong>arquitectura de una computadora</strong> describe la organización interna de sus componentes y cómo se comunican entre sí. La <strong>estructura</strong> se refiere a la forma física de esos componentes, como la placa base, los buses y los dispositivos de almacenamiento.</p>
+      <p>Una computadora moderna puede dividirse en cuatro niveles esenciales: <strong>hardware, firmware, sistema operativo y software de aplicación</strong>.</p>
+    </div>
+
+    <div class="theme-visual">
+      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80" alt="Placa madre y componentes de una computadora" loading="lazy">
+    </div>
+
+    <div class="concept-map">
+      <h3 id="estructura-basica">🧩 Estructura básica</h3>
+      <div class="map-branches">
+        <div class="map-branch">
+          <h4>💻 Hardware</h4>
+          <ul>
+            <li>Procesador</li>
+            <li>Memoria RAM</li>
+            <li>Almacenamiento</li>
+            <li>Tarjeta gráfica</li>
+          </ul>
+        </div>
+        <div class="map-branch">
+          <h4>🔧 Firmware</h4>
+          <ul>
+            <li>BIOS / UEFI</li>
+            <li>Configuración básica del hardware</li>
+            <li>Inicio del sistema</li>
+          </ul>
+        </div>
+        <div class="map-branch">
+          <h4>🖥️ Sistema operativo</h4>
+          <ul>
+            <li>Controla el hardware</li>
+            <li>Gestiona procesos y memoria</li>
+            <li>Permite ejecutar programas</li>
+          </ul>
+        </div>
+        <div class="map-branch">
+          <h4>🧰 Software</h4>
+          <ul>
+            <li>Aplicaciones</li>
+            <li>Programas</li>
+            <li>Servicios o procesos de usuario</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 id="actividad-arquitectura">Actividad</h3>
+      <p><strong>AC:</strong> En grupos de 3, discutan cómo creen que se podría mejorar la interacción entre los componentes de una computadora. Piensen en problemas como cuellos de botella o fallos de comunicación.</p>
+      <div class="highlight">
+        <p><strong>Respuesta del grupo:</strong> Mejorar la interacción entre componentes implica reducir los cuellos de botella en el bus de datos, optimizar la comunicación entre CPU, memoria y GPU, y usar cachés más eficientes.</p>
+        <p>Una solución es implementar un mejor diseño de interconexión, como buses de alta velocidad y controladores más inteligentes que detecten y prioricen el tráfico crítico. También es importante mejorar la sincronización entre los módulos para evitar retrasos causados por esperas innecesarias.</p>
+        <p>Además, para evitar fallos de comunicación se puede emplear una arquitectura con protocolos de datos más robustos y tolerantes a errores, así como componentes que compartan información de estado en tiempo real. Esto ayuda a que el procesador, la memoria y los dispositivos de entrada/salida trabajen de forma más coordinada.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- TEMA 5: TIPOS DE ARQUITECTURA DEL COMPUTADOR -->
+  <article id="tema5">
+    <div class="section-header">
+      <div class="section-number">05</div>
+      <div class="section-title-wrap">
+        <div class="section-tag">Tema 5</div>
+        <h2>Tipos de arquitectura del computador</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <p>Los tipos de arquitectura describen cómo se organiza la CPU y la forma en que se accede a la memoria y a los datos. En arquitectura informática, estas diferencias afectan directamente el rendimiento, la complejidad y el consumo energético.</p>
+    </div>
+
+    <div class="theme-visual">
+      <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80" alt="Procesadores y arquitectura de computación moderna" loading="lazy">
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Arquitectura</th>
+            <th>Descripción</th>
+            <th>Ejemplo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Von Neumann</td>
+            <td>Programa y datos en la misma memoria.</td>
+            <td>Computadoras tradicionales</td>
+          </tr>
+          <tr>
+            <td>Harvard</td>
+            <td>Programa y datos en memorias separadas.</td>
+            <td>Microcontroladores y DSP</td>
+          </tr>
+          <tr>
+            <td>CISC</td>
+            <td>Instrucciones complejas y de longitud variable.</td>
+            <td>Intel x86</td>
+          </tr>
+          <tr>
+            <td>RISC</td>
+            <td>Instrucciones simples, rápidas y más eficientes.</td>
+            <td>ARM</td>
+          </tr>
+          <tr>
+            <td>Pipeline</td>
+            <td>Procesa varias etapas de una instrucción en paralelo.</td>
+            <td>Procesadores modernos</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <!-- TEMA 6: SISTEMA DE NUMERACIÓN -->
+  <article id="tema6">
+    <div class="section-header">
+      <div class="section-number">06</div>
+      <div class="section-title-wrap">
+        <div class="section-tag">Tema 6</div>
+        <h2>Sistema de numeración</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <p>El sistema de numeración es esencial en arquitectura porque las computadoras operan con valores codificados en diferentes bases. El sistema binario es el más importante, pero también se usan octal y hexadecimal para simplificar la lectura de datos.</p>
+    </div>
+
+    <div class="theme-visual">
+      <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80" alt="Código binario y representación de datos digitales" loading="lazy">
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Base</th>
+            <th>Símbolos</th>
+            <th>Uso común</th>
+            <th>Ejemplo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Binaria</td>
+            <td>0 y 1</td>
+            <td>Procesamiento interno</td>
+            <td>1010 = 10</td>
+          </tr>
+          <tr>
+            <td>Octal</td>
+            <td>0–7</td>
+            <td>Representación compacta de bits</td>
+            <td>17 = 15</td>
+          </tr>
+          <tr>
+            <td>Decimal</td>
+            <td>0–9</td>
+            <td>Uso humano</td>
+            <td>25</td>
+          </tr>
+          <tr>
+            <td>Hexadecimal</td>
+            <td>0–9 y A–F</td>
+            <td>Direcciones y colores</td>
+            <td>1A = 26</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="highlight">
+      <p><strong>Dato clave:</strong> El hexadecimal es muy útil porque permite representar grupos de 4 bits de forma más compacta, lo que simplifica la lectura de direcciones de memoria y códigos binarios.</p>
+    </div>
+  </article>
+
+  <!-- TEMA 7: COMPONENTES INTERNOS DEL COMPUTADOR -->
+  <article id="tema7">
+    <div class="section-header">
+      <div class="section-number">07</div>
+      <div class="section-title-wrap">
+        <div class="section-tag">Tema 7</div>
+        <h2>Componentes internos del computador</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <p>Los componentes internos son los dispositivos que permiten que una computadora funcione de forma coordinada. Cada uno tiene una función específica dentro del flujo de datos y energía del equipo.</p>
+    </div>
+
+    <div class="theme-visual">
+      <img src="https://images.unsplash.com/photo-1518432031361-6e0b6c6b5b5e?auto=format&fit=crop&w=1200&q=80" alt="Componentes internos de una computadora ensamblada" loading="lazy">
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Componente</th>
+            <th>Función</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CPU</td>
+            <td>Procesa instrucciones y realiza cálculos.</td>
+          </tr>
+          <tr>
+            <td>Memoria RAM</td>
+            <td>Almacena temporalmente datos e instrucciones en uso.</td>
+          </tr>
+          <tr>
+            <td>Almacenamiento SSD/HDD</td>
+            <td>Guarda datos de forma persistente.</td>
+          </tr>
+          <tr>
+            <td>Placa base</td>
+            <td>Conecta y comunica todos los componentes.</td>
+          </tr>
+          <tr>
+            <td>GPU</td>
+            <td>Procesa gráficos y tareas paralelas.</td>
+          </tr>
+          <tr>
+            <td>Fuente de poder</td>
+            <td>Convierte corriente eléctrica y distribuye energía.</td>
+          </tr>
+          <tr>
+            <td>Ventilación</td>
+            <td>Disipa el calor y evita fallos por sobrecalentamiento.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="highlight">
+      <p><strong>Resumen:</strong> Aunque todos los componentes cumplen funciones distintas, su trabajo conjunto permite que el computador ejecute tareas de manera eficiente y estable.</p>
+    </div>
+  </article>
+
+  <div class="divider"></div>
+
+  <!-- CONCLUSIONES -->
+  <article id="conclusiones">
+    <div class="section-header">
+      <div class="section-number">08</div>
+      <div class="section-title-wrap">
+        <div class="section-tag">Cierre</div>
+        <h2>Conclusiones</h2>
+      </div>
+    </div>
+
+    <div class="conclusion">
+      <h3 id="conclusion-computador">📌 Conclusión — El Computador y su arquitectura</h3>
+      <p>La computadora es uno de los inventos más transformadores de la historia humana. En pocas décadas, evolucionó de máquinas inmensas que realizaban operaciones básicas a dispositivos portátiles capaces de conectar al mundo entero. Su arquitectura, basada en los principios de Von Neumann, ha demostrado ser increíblemente flexible y adaptable, permitiendo décadas de innovación sin cambiar su estructura lógica fundamental. Comprender cómo está organizado un computador es esencial para cualquier profesional del área tecnológica.</p>
+    </div>
+
+    <div class="conclusion">
+      <h3 id="conclusion-evolucion">📌 Conclusión — Evolución histórica</h3>
+      <p>El recorrido desde los tubos de vacío hasta los microprocesadores de múltiples núcleos ilustra cómo la miniaturización y la integración de componentes han sido los motores del progreso. Cada generación de computadoras no solo fue más pequeña y rápida, sino que democratizó el acceso a la tecnología: lo que antes era exclusivo de grandes instituciones hoy está en el bolsillo de cualquier persona.</p>
+    </div>
+
+    <div class="conclusion">
+      <h3 id="conclusion-cuantica">📌 Conclusión — Computadoras cuánticas</h3>
+      <p>La computación cuántica representa el siguiente salto evolutivo en la historia del procesamiento de información. Aunque aún enfrenta desafíos técnicos importantes como el manejo de errores y la escalabilidad, los avances de Google, IBM y universidades líderes demuestran que esta tecnología está dejando de ser ciencia ficción para convertirse en realidad aplicada. En los próximos años, la computación cuántica podría revolucionar áreas tan críticas como la medicina, la seguridad informática y la inteligencia artificial.</p>
+    </div>
+  </article>
+
+</main>
+
+<footer>
+  <p>Blog académico · <strong>Arquitectura de Computadoras</strong> · Primer Parcial · Semanas 6–7</p>
+  <p><strong>Autor:</strong> Jossue Moya · <strong>Universidad:</strong> Universidad Laica Eloy Alfaro de Manabí</p>
+  <p>Fuentes consultadas: IBM Research, Google Quantum AI, Iberdrola, BBVA Innovation, Infobae Tecnología, MIT Quantum Index Report 2025</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
